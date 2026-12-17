@@ -1,0 +1,399 @@
+{
+  "schema_version": 0,
+  "status": "SYNTHETIC_FIXTURE_status",
+  "warning": "SYNTHETIC_FIXTURE_warning",
+  "source_workbook": "synthetic-fixture.xlsx",
+  "records": [
+    {
+      "material_id": "SYNTHETIC_FIXTURE_material_id",
+      "category": "SYNTHETIC_FIXTURE_category",
+      "display_name": "SYNTHETIC_FIXTURE_display_name",
+      "material_name": "SYNTHETIC_FIXTURE_material_name",
+      "fields": {
+        "廠牌": "SYNTHETIC_FIXTURE_廠牌",
+        "型號": "SYNTHETIC_FIXTURE_型號",
+        "規格": "SYNTHETIC_FIXTURE_規格"
+      },
+      "search_text": "SYNTHETIC_FIXTURE_search_text",
+      "source": {
+        "workbook": "SYNTHETIC_FIXTURE_SOURCE",
+        "sheet": "SYNTHETIC_FIXTURE_sheet",
+        "rows": "SYNTHETIC_FIXTURE_rows"
+      },
+      "source_status": "SYNTHETIC_FIXTURE_source_status"
+    },
+    {
+      "material_id": "SYNTHETIC_FIXTURE_material_id",
+      "category": "SYNTHETIC_FIXTURE_category",
+      "display_name": "SYNTHETIC_FIXTURE_display_name",
+      "material_name": "SYNTHETIC_FIXTURE_material_name",
+      "fields": {
+        "廠牌": "SYNTHETIC_FIXTURE_廠牌",
+        "型號": "SYNTHETIC_FIXTURE_型號",
+        "規格": "SYNTHETIC_FIXTURE_規格"
+      },
+      "search_text": "SYNTHETIC_FIXTURE_search_text",
+      "source": {
+        "workbook": "SYNTHETIC_FIXTURE_SOURCE",
+        "sheet": "SYNTHETIC_FIXTURE_sheet",
+        "rows": "SYNTHETIC_FIXTURE_rows"
+      },
+      "source_status": "SYNTHETIC_FIXTURE_source_status"
+    },
+    {
+      "material_id": "SYNTHETIC_FIXTURE_material_id",
+      "category": "SYNTHETIC_FIXTURE_category",
+      "display_name": "SYNTHETIC_FIXTURE_display_name",
+      "material_name": "SYNTHETIC_FIXTURE_material_name",
+      "fields": {
+        "廠牌": "SYNTHETIC_FIXTURE_廠牌",
+        "型號": "SYNTHETIC_FIXTURE_型號",
+        "規格": "SYNTHETIC_FIXTURE_規格"
+      },
+      "search_text": "SYNTHETIC_FIXTURE_search_text",
+      "source": {
+        "workbook": "SYNTHETIC_FIXTURE_SOURCE",
+        "sheet": "SYNTHETIC_FIXTURE_sheet",
+        "rows": "SYNTHETIC_FIXTURE_rows"
+      },
+      "source_status": "SYNTHETIC_FIXTURE_source_status"
+    },
+    {
+      "material_id": "SYNTHETIC_FIXTURE_material_id",
+      "category": "SYNTHETIC_FIXTURE_category",
+      "display_name": "SYNTHETIC_FIXTURE_display_name",
+      "material_name": "SYNTHETIC_FIXTURE_material_name",
+      "fields": {
+        "廠牌": "SYNTHETIC_FIXTURE_廠牌",
+        "型號規格": "SYNTHETIC_FIXTURE_型號規格"
+      },
+      "search_text": "SYNTHETIC_FIXTURE_search_text",
+      "source": {
+        "workbook": "SYNTHETIC_FIXTURE_SOURCE",
+        "sheet": "SYNTHETIC_FIXTURE_sheet",
+        "rows": "SYNTHETIC_FIXTURE_rows"
+      },
+      "source_status": "SYNTHETIC_FIXTURE_source_status"
+    },
+    {
+      "material_id": "SYNTHETIC_FIXTURE_material_id",
+      "category": "SYNTHETIC_FIXTURE_category",
+      "display_name": "SYNTHETIC_FIXTURE_display_name",
+      "material_name": "SYNTHETIC_FIXTURE_material_name",
+      "fields": {
+        "廠牌": "SYNTHETIC_FIXTURE_廠牌",
+        "型號規格": "SYNTHETIC_FIXTURE_型號規格"
+      },
+      "search_text": "SYNTHETIC_FIXTURE_search_text",
+      "source": {
+        "workbook": "SYNTHETIC_FIXTURE_SOURCE",
+        "sheet": "SYNTHETIC_FIXTURE_sheet",
+        "rows": "SYNTHETIC_FIXTURE_rows"
+      },
+      "source_status": "SYNTHETIC_FIXTURE_source_status"
+    },
+    {
+      "material_id": "SYNTHETIC_FIXTURE_material_id",
+      "category": "SYNTHETIC_FIXTURE_category",
+      "display_name": "SYNTHETIC_FIXTURE_display_name",
+      "material_name": "SYNTHETIC_FIXTURE_material_name",
+      "fields": {
+        "廠牌": "SYNTHETIC_FIXTURE_廠牌",
+        "型號規格": "SYNTHETIC_FIXTURE_型號規格"
+      },
+      "search_text": "SYNTHETIC_FIXTURE_search_text",
+      "source": {
+        "workbook": "SYNTHETIC_FIXTURE_SOURCE",
+        "sheet": "SYNTHETIC_FIXTURE_sheet",
+        "rows": "SYNTHETIC_FIXTURE_rows"
+      },
+      "source_status": "SYNTHETIC_FIXTURE_source_status"
+    },
+    {
+      "material_id": "SYNTHETIC_FIXTURE_material_id",
+      "category": "SYNTHETIC_FIXTURE_category",
+      "display_name": "SYNTHETIC_FIXTURE_display_name",
+      "material_name": "SYNTHETIC_FIXTURE_material_name",
+      "fields": {
+        "廠牌/型號": "SYNTHETIC_FIXTURE_廠牌/型號",
+        "不銹鋼管13∮x0.8mmx保溫被覆管(6.0mm)(附防結露保溫)": "SYNTHETIC_FIXTURE_不銹鋼管13∮x0.8mmx保溫被覆管(6.0mm)(附防結露保溫)",
+        "不銹鋼管20∮x1.0mmx保溫被覆管(6.0mm)(附防結露保溫)": "SYNTHETIC_FIXTURE_不銹鋼管20∮x1.0mmx保溫被覆管(6.0mm)(附防結露保溫)",
+        "不銹鋼管25∮x1.0mm×保溫被覆管(6.0mm)(附防結露保溫)": "SYNTHETIC_FIXTURE_不銹鋼管25∮x1.0mm×保溫被覆管(6.0mm)(附防結露保溫)"
+      },
+      "search_text": "SYNTHETIC_FIXTURE_search_text",
+      "source": {
+        "workbook": "SYNTHETIC_FIXTURE_SOURCE",
+        "sheet": "SYNTHETIC_FIXTURE_sheet",
+        "rows": "SYNTHETIC_FIXTURE_rows"
+      },
+      "source_status": "SYNTHETIC_FIXTURE_source_status"
+    },
+    {
+      "material_id": "SYNTHETIC_FIXTURE_material_id",
+      "category": "SYNTHETIC_FIXTURE_category",
+      "display_name": "SYNTHETIC_FIXTURE_display_name",
+      "material_name": "SYNTHETIC_FIXTURE_material_name",
+      "fields": {
+        "廠牌": "SYNTHETIC_FIXTURE_廠牌",
+        "規格/長度": "SYNTHETIC_FIXTURE_規格/長度",
+        "長度": "SYNTHETIC_FIXTURE_長度",
+        "數量": "SYNTHETIC_FIXTURE_數量"
+      },
+      "search_text": "SYNTHETIC_FIXTURE_search_text",
+      "source": {
+        "workbook": "SYNTHETIC_FIXTURE_SOURCE",
+        "sheet": "SYNTHETIC_FIXTURE_sheet",
+        "rows": "SYNTHETIC_FIXTURE_rows"
+      },
+      "source_status": "SYNTHETIC_FIXTURE_source_status"
+    },
+    {
+      "material_id": "SYNTHETIC_FIXTURE_material_id",
+      "category": "SYNTHETIC_FIXTURE_category",
+      "display_name": "SYNTHETIC_FIXTURE_display_name",
+      "material_name": "SYNTHETIC_FIXTURE_material_name",
+      "fields": {
+        "廠牌": "SYNTHETIC_FIXTURE_廠牌",
+        "規格尺寸": "SYNTHETIC_FIXTURE_規格尺寸"
+      },
+      "search_text": "SYNTHETIC_FIXTURE_search_text",
+      "source": {
+        "workbook": "SYNTHETIC_FIXTURE_SOURCE",
+        "sheet": "SYNTHETIC_FIXTURE_sheet",
+        "rows": "SYNTHETIC_FIXTURE_rows"
+      },
+      "source_status": "SYNTHETIC_FIXTURE_source_status"
+    },
+    {
+      "material_id": "SYNTHETIC_FIXTURE_material_id",
+      "category": "SYNTHETIC_FIXTURE_category",
+      "display_name": "SYNTHETIC_FIXTURE_display_name",
+      "material_name": "SYNTHETIC_FIXTURE_material_name",
+      "fields": {
+        "廠牌": "SYNTHETIC_FIXTURE_廠牌",
+        "規格": "SYNTHETIC_FIXTURE_規格"
+      },
+      "search_text": "SYNTHETIC_FIXTURE_search_text",
+      "source": {
+        "workbook": "SYNTHETIC_FIXTURE_SOURCE",
+        "sheet": "SYNTHETIC_FIXTURE_sheet",
+        "rows": "SYNTHETIC_FIXTURE_rows"
+      },
+      "source_status": "SYNTHETIC_FIXTURE_source_status"
+    },
+    {
+      "material_id": "SYNTHETIC_FIXTURE_material_id",
+      "category": "SYNTHETIC_FIXTURE_category",
+      "display_name": "SYNTHETIC_FIXTURE_display_name",
+      "material_name": "SYNTHETIC_FIXTURE_material_name",
+      "fields": {
+        "廠牌": "SYNTHETIC_FIXTURE_廠牌",
+        "長度": "SYNTHETIC_FIXTURE_長度",
+        "規格": "SYNTHETIC_FIXTURE_規格"
+      },
+      "search_text": "SYNTHETIC_FIXTURE_search_text",
+      "source": {
+        "workbook": "SYNTHETIC_FIXTURE_SOURCE",
+        "sheet": "SYNTHETIC_FIXTURE_sheet",
+        "rows": "SYNTHETIC_FIXTURE_rows"
+      },
+      "source_status": "SYNTHETIC_FIXTURE_source_status"
+    },
+    {
+      "material_id": "SYNTHETIC_FIXTURE_material_id",
+      "category": "SYNTHETIC_FIXTURE_category",
+      "display_name": "SYNTHETIC_FIXTURE_display_name",
+      "material_name": "SYNTHETIC_FIXTURE_material_name",
+      "fields": {
+        "名稱": "SYNTHETIC_FIXTURE_名稱",
+        "廠牌": "SYNTHETIC_FIXTURE_廠牌",
+        "型號": "SYNTHETIC_FIXTURE_型號",
+        "音壓位準等級": "SYNTHETIC_FIXTURE_音壓位準等級",
+        "型式認可": "SYNTHETIC_FIXTURE_型式認可"
+      },
+      "search_text": "SYNTHETIC_FIXTURE_search_text",
+      "source": {
+        "workbook": "SYNTHETIC_FIXTURE_SOURCE",
+        "sheet": "SYNTHETIC_FIXTURE_sheet",
+        "rows": "SYNTHETIC_FIXTURE_rows"
+      },
+      "source_status": "SYNTHETIC_FIXTURE_source_status"
+    },
+    {
+      "material_id": "SYNTHETIC_FIXTURE_material_id",
+      "category": "SYNTHETIC_FIXTURE_category",
+      "display_name": "SYNTHETIC_FIXTURE_display_name",
+      "material_name": "SYNTHETIC_FIXTURE_material_name",
+      "fields": {
+        "名稱": "SYNTHETIC_FIXTURE_名稱",
+        "尺寸": "SYNTHETIC_FIXTURE_尺寸"
+      },
+      "search_text": "SYNTHETIC_FIXTURE_search_text",
+      "source": {
+        "workbook": "SYNTHETIC_FIXTURE_SOURCE",
+        "sheet": "SYNTHETIC_FIXTURE_sheet",
+        "rows": "SYNTHETIC_FIXTURE_rows"
+      },
+      "source_status": "SYNTHETIC_FIXTURE_source_status"
+    },
+    {
+      "material_id": "SYNTHETIC_FIXTURE_material_id",
+      "category": "SYNTHETIC_FIXTURE_category",
+      "display_name": "SYNTHETIC_FIXTURE_display_name",
+      "material_name": "SYNTHETIC_FIXTURE_material_name",
+      "fields": {
+        "名稱": "SYNTHETIC_FIXTURE_名稱",
+        "廠牌": "SYNTHETIC_FIXTURE_廠牌",
+        "標稱壓力": "SYNTHETIC_FIXTURE_標稱壓力",
+        "尺寸": "SYNTHETIC_FIXTURE_尺寸",
+        "材質": "SYNTHETIC_FIXTURE_材質"
+      },
+      "search_text": "SYNTHETIC_FIXTURE_search_text",
+      "source": {
+        "workbook": "SYNTHETIC_FIXTURE_SOURCE",
+        "sheet": "SYNTHETIC_FIXTURE_sheet",
+        "rows": "SYNTHETIC_FIXTURE_rows"
+      },
+      "source_status": "SYNTHETIC_FIXTURE_source_status"
+    },
+    {
+      "material_id": "SYNTHETIC_FIXTURE_material_id",
+      "category": "SYNTHETIC_FIXTURE_category",
+      "display_name": "SYNTHETIC_FIXTURE_display_name",
+      "material_name": "SYNTHETIC_FIXTURE_material_name",
+      "fields": {
+        "產品規格": "SYNTHETIC_FIXTURE_產品規格"
+      },
+      "search_text": "SYNTHETIC_FIXTURE_search_text",
+      "source": {
+        "workbook": "SYNTHETIC_FIXTURE_SOURCE",
+        "sheet": "SYNTHETIC_FIXTURE_sheet",
+        "rows": "SYNTHETIC_FIXTURE_rows"
+      },
+      "source_status": "SYNTHETIC_FIXTURE_source_status"
+    },
+    {
+      "material_id": "SYNTHETIC_FIXTURE_material_id",
+      "category": "SYNTHETIC_FIXTURE_category",
+      "display_name": "SYNTHETIC_FIXTURE_display_name",
+      "material_name": "SYNTHETIC_FIXTURE_material_name",
+      "fields": {
+        "廠牌": "SYNTHETIC_FIXTURE_廠牌",
+        "產品規範": "SYNTHETIC_FIXTURE_產品規範",
+        "產品規格": "SYNTHETIC_FIXTURE_產品規格"
+      },
+      "search_text": "SYNTHETIC_FIXTURE_search_text",
+      "source": {
+        "workbook": "SYNTHETIC_FIXTURE_SOURCE",
+        "sheet": "SYNTHETIC_FIXTURE_sheet",
+        "rows": "SYNTHETIC_FIXTURE_rows"
+      },
+      "source_status": "SYNTHETIC_FIXTURE_source_status"
+    },
+    {
+      "material_id": "SYNTHETIC_FIXTURE_material_id",
+      "category": "SYNTHETIC_FIXTURE_category",
+      "display_name": "SYNTHETIC_FIXTURE_display_name",
+      "material_name": "SYNTHETIC_FIXTURE_material_name",
+      "fields": {
+        "廠牌": "SYNTHETIC_FIXTURE_廠牌",
+        "規格": "SYNTHETIC_FIXTURE_規格"
+      },
+      "search_text": "SYNTHETIC_FIXTURE_search_text",
+      "source": {
+        "workbook": "SYNTHETIC_FIXTURE_SOURCE",
+        "sheet": "SYNTHETIC_FIXTURE_sheet",
+        "rows": "SYNTHETIC_FIXTURE_rows"
+      },
+      "source_status": "SYNTHETIC_FIXTURE_source_status"
+    },
+    {
+      "material_id": "SYNTHETIC_FIXTURE_material_id",
+      "category": "SYNTHETIC_FIXTURE_category",
+      "display_name": "SYNTHETIC_FIXTURE_display_name",
+      "material_name": "SYNTHETIC_FIXTURE_material_name",
+      "fields": {
+        "型號規格": "SYNTHETIC_FIXTURE_型號規格"
+      },
+      "search_text": "SYNTHETIC_FIXTURE_search_text",
+      "source": {
+        "workbook": "SYNTHETIC_FIXTURE_SOURCE",
+        "sheet": "SYNTHETIC_FIXTURE_sheet",
+        "rows": "SYNTHETIC_FIXTURE_rows"
+      },
+      "source_status": "SYNTHETIC_FIXTURE_source_status"
+    },
+    {
+      "material_id": "SYNTHETIC_FIXTURE_material_id",
+      "category": "SYNTHETIC_FIXTURE_category",
+      "display_name": "SYNTHETIC_FIXTURE_display_name",
+      "material_name": "SYNTHETIC_FIXTURE_material_name",
+      "fields": {
+        "廠牌": "SYNTHETIC_FIXTURE_廠牌",
+        "型號": "SYNTHETIC_FIXTURE_型號",
+        "規格": "SYNTHETIC_FIXTURE_規格"
+      },
+      "search_text": "SYNTHETIC_FIXTURE_search_text",
+      "source": {
+        "workbook": "SYNTHETIC_FIXTURE_SOURCE",
+        "sheet": "SYNTHETIC_FIXTURE_sheet",
+        "rows": "SYNTHETIC_FIXTURE_rows"
+      },
+      "source_status": "SYNTHETIC_FIXTURE_source_status"
+    },
+    {
+      "material_id": "SYNTHETIC_FIXTURE_material_id",
+      "category": "SYNTHETIC_FIXTURE_category",
+      "display_name": "SYNTHETIC_FIXTURE_display_name",
+      "material_name": "SYNTHETIC_FIXTURE_material_name",
+      "fields": {
+        "廠牌": "SYNTHETIC_FIXTURE_廠牌",
+        "項目名稱": "SYNTHETIC_FIXTURE_項目名稱",
+        "規格": "SYNTHETIC_FIXTURE_規格"
+      },
+      "search_text": "SYNTHETIC_FIXTURE_search_text",
+      "source": {
+        "workbook": "SYNTHETIC_FIXTURE_SOURCE",
+        "sheet": "SYNTHETIC_FIXTURE_sheet",
+        "rows": "SYNTHETIC_FIXTURE_rows"
+      },
+      "source_status": "SYNTHETIC_FIXTURE_source_status"
+    },
+    {
+      "material_id": "SYNTHETIC_FIXTURE_material_id",
+      "category": "SYNTHETIC_FIXTURE_category",
+      "display_name": "SYNTHETIC_FIXTURE_display_name",
+      "material_name": "SYNTHETIC_FIXTURE_material_name",
+      "fields": {
+        "廠牌": "SYNTHETIC_FIXTURE_廠牌",
+        "名稱": "SYNTHETIC_FIXTURE_名稱",
+        "規格": "SYNTHETIC_FIXTURE_規格"
+      },
+      "search_text": "SYNTHETIC_FIXTURE_search_text",
+      "source": {
+        "workbook": "SYNTHETIC_FIXTURE_SOURCE",
+        "sheet": "SYNTHETIC_FIXTURE_sheet",
+        "rows": "SYNTHETIC_FIXTURE_rows"
+      },
+      "source_status": "SYNTHETIC_FIXTURE_source_status"
+    },
+    {
+      "material_id": "SYNTHETIC_FIXTURE_material_id",
+      "category": "SYNTHETIC_FIXTURE_category",
+      "display_name": "SYNTHETIC_FIXTURE_display_name",
+      "material_name": "SYNTHETIC_FIXTURE_material_name",
+      "fields": {
+        "廠牌": "SYNTHETIC_FIXTURE_廠牌",
+        "項目名稱": "SYNTHETIC_FIXTURE_項目名稱",
+        "型號規格": "SYNTHETIC_FIXTURE_型號規格"
+      },
+      "search_text": "SYNTHETIC_FIXTURE_search_text",
+      "source": {
+        "workbook": "SYNTHETIC_FIXTURE_SOURCE",
+        "sheet": "SYNTHETIC_FIXTURE_sheet",
+        "rows": "SYNTHETIC_FIXTURE_rows"
+      },
+      "source_status": "SYNTHETIC_FIXTURE_source_status"
+    }
+  ]
+}

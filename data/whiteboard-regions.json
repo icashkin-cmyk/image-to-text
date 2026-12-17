@@ -1,0 +1,86 @@
+{
+  "schema_version": 0,
+  "warning": "SYNTHETIC_FIXTURE_warning",
+  "regions": [
+    {
+      "file": "fixture-01.json",
+      "original_image": "fixtures/fixture-01.svg",
+      "board_image": "fixtures/fixture-01-board.svg",
+      "region_status": "SYNTHETIC_FIXTURE_region_status",
+      "character_bbox_status": "SYNTHETIC_FIXTURE_character_bbox_status",
+      "source": "SYNTHETIC_FIXTURE_SOURCE"
+    },
+    {
+      "file": "fixture-02.json",
+      "original_image": "fixtures/fixture-02.svg",
+      "board_image": "fixtures/fixture-02-board.svg",
+      "region_status": "SYNTHETIC_FIXTURE_region_status",
+      "character_bbox_status": "SYNTHETIC_FIXTURE_character_bbox_status",
+      "source": "SYNTHETIC_FIXTURE_SOURCE"
+    },
+    {
+      "file": "fixture-03.json",
+      "original_image": "fixtures/fixture-03.svg",
+      "board_image": "fixtures/fixture-03-board.svg",
+      "region_status": "SYNTHETIC_FIXTURE_region_status",
+      "character_bbox_status": "SYNTHETIC_FIXTURE_character_bbox_status",
+      "source": "SYNTHETIC_FIXTURE_SOURCE"
+    },
+    {
+      "file": "fixture-04.json",
+      "original_image": "fixtures/fixture-04.svg",
+      "board_image": "fixtures/fixture-04-board.svg",
+      "region_status": "SYNTHETIC_FIXTURE_region_status",
+      "character_bbox_status": "SYNTHETIC_FIXTURE_character_bbox_status",
+      "source": "SYNTHETIC_FIXTURE_SOURCE"
+    },
+    {
+      "file": "fixture-05.json",
+      "original_image": "fixtures/fixture-05.svg",
+      "board_image": "fixtures/fixture-05-board.svg",
+      "region_status": "SYNTHETIC_FIXTURE_region_status",
+      "character_bbox_status": "SYNTHETIC_FIXTURE_character_bbox_status",
+      "source": "SYNTHETIC_FIXTURE_SOURCE"
+    },
+    {
+      "file": "fixture-06.json",
+      "original_image": "fixtures/fixture-06.svg",
+      "board_image": "fixtures/fixture-06-board.svg",
+      "region_status": "SYNTHETIC_FIXTURE_region_status",
+      "character_bbox_status": "SYNTHETIC_FIXTURE_character_bbox_status",
+      "source": "SYNTHETIC_FIXTURE_SOURCE"
+    },
+    {
+      "file": "fixture-07.json",
+      "original_image": "fixtures/fixture-07.svg",
+      "board_image": "fixtures/fixture-07-board.svg",
+      "region_status": "SYNTHETIC_FIXTURE_region_status",
+      "character_bbox_status": "SYNTHETIC_FIXTURE_character_bbox_status",
+      "source": "SYNTHETIC_FIXTURE_SOURCE"
+    },
+    {
+      "file": "fixture-08.json",
+      "original_image": "fixtures/fixture-08.svg",
+      "board_image": "fixtures/fixture-08-board.svg",
+      "region_status": "SYNTHETIC_FIXTURE_region_status",
+      "character_bbox_status": "SYNTHETIC_FIXTURE_character_bbox_status",
+      "source": "SYNTHETIC_FIXTURE_SOURCE"
+    },
+    {
+      "file": "fixture-09.json",
+      "original_image": "fixtures/fixture-09.svg",
+      "board_image": "fixtures/fixture-09-board.svg",
+      "region_status": "SYNTHETIC_FIXTURE_region_status",
+      "character_bbox_status": "SYNTHETIC_FIXTURE_character_bbox_status",
+      "source": "SYNTHETIC_FIXTURE_SOURCE"
+    },
+    {
+      "file": "fixture-10.json",
+      "original_image": "fixtures/fixture-10.svg",
+      "board_image": "fixtures/fixture-10-board.svg",
+      "region_status": "SYNTHETIC_FIXTURE_region_status",
+      "character_bbox_status": "SYNTHETIC_FIXTURE_character_bbox_status",
+      "source": "SYNTHETIC_FIXTURE_SOURCE"
+    }
+  ]
+}
